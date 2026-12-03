@@ -1,0 +1,33 @@
+div {
+    display: flex;
+}
+
+.calc {
+    display: flex;
+    flex-direction: column;
+    justify-content: fl;
+    height: 360px;
+    width: 280px;
+    border: 1px solid black;
+    padding: 0px;
+    margin: 0px;
+}
+
+.display {
+    display: flex;
+    padding: 0px;
+    margin: 0px;
+    margin-top: 0px;
+    padding: 20px;
+    font-size: 20px;
+    font-family: 'Seven Segment', monospace;
+    background-color: #9ead86;
+    color: #1c2414;
+    padding: 12px 16px;
+    justify-content: flex-end;
+}
+
+button {
+    width: 70px;
+    height: 78px;
+}
